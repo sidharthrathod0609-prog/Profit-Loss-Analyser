@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Rathven Jewellery | Profit & Loss Analyser</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <h1>💎 Rathven Jewellery</h1>
+
+    <!-- LIVE PRICE DISPLAY -->
+    <div class="price-board">
+        <div>Gold (1kg): ₹ <span id="goldPrice">0</span></div>
+        <div>Silver (1kg): ₹ <span id="silverPrice">0</span></div>
+    </div>
+
+    <!-- GRAPH SECTION -->
+    <div class="card">
+        <h2>Live Gold & Silver Price Graph</h2>
+        <canvas id="priceChart"></canvas>
+    </div>
+
+    <!-- CUSTOMER REGISTRATION -->
+    <div class="card">
+        <h2>Customer Registration</h2>
+
+        <input type="text" id="custName" placeholder="Customer Name">
+        <input type="date" id="purchaseDate">
+
+        <select id="metalType">
+            <option value="silver">Silver</option>
+            <option value="gold">Gold</option>
+        </select>
+
+        <input type="number" id="quantity" placeholder="Quantity (kg)">
+        <input type="number" id="buyPrice" placeholder="Bought Price (₹)">
+
+        <button id="registerBtn">Register Customer</button>
+    </div>
+
+    <!-- SEARCH SECTION -->
+    <div class="card">
+        <h2>Search Customer Profit</h2>
+        <input type="number" id="searchId" placeholder="Register Number">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- RESULT -->
+    <div class="result" id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
